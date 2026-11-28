@@ -17,8 +17,8 @@
   },
   "2026-11-29": {
    "cricket": 0,
-   "football": 1,
-   "news": 4
+   "football": 2,
+   "news": 5
   }
  },
  "last_run_date": "2026-11-29",
@@ -2453,6 +2453,19 @@
   "3c0ab554e5439ed9",
   "8fffd851d0f136f6",
   "057b518c14f5d040",
-  "a12efdd93bbe57b6"
+  "a12efdd93bbe57b6",
+  "a7ba9b93dc9b4063",
+  "68f3437c80cae6d8",
+  "fbad4ad2482839b8",
+  "42e383db2efcd9e0",
+  "37ee816bcec930d5",
+  "1d7cc153be5d217b",
+  "945e8b6ca7a8cf87",
+  "286eea3f93f56566",
+  "454b835fbea3d7a1",
+  "db94e7cc085cd7ae",
+  "89c938f0dc072e6f",
+  "d627eff11b5753c5",
+  "f26e3acb585ef433"
  ]
 }
