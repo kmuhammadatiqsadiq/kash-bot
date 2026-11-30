@@ -18,7 +18,7 @@
   "2026-11-30": {
    "cricket": 0,
    "football": 4,
-   "news": 5
+   "news": 6
   }
  },
  "last_run_date": "2026-11-30",
@@ -2781,6 +2781,11 @@
   "b5e19ea2d1df7858",
   "1b254d83b9d13f5f",
   "bfcd50635bbe9724",
-  "1cc1322ce6a7c812"
+  "1cc1322ce6a7c812",
+  "b358e60b45453a4e",
+  "710e0c19ac0fa4d9",
+  "0ab773d0cfbd200f",
+  "06444d73a18eac7a",
+  "4ff15dbb1e09fc43"
  ]
 }
