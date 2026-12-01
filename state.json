@@ -1,10 +1,5 @@
 {
  "daily": {
-  "2026-11-28": {
-   "cricket": 1,
-   "football": 4,
-   "news": 7
-  },
   "2026-11-29": {
    "cricket": 0,
    "football": 4,
@@ -19,9 +14,14 @@
    "cricket": 6,
    "football": 4,
    "news": 7
+  },
+  "2026-12-02": {
+   "cricket": 1,
+   "football": 3,
+   "news": 4
   }
  },
- "last_run_date": "2026-12-01",
+ "last_run_date": "2026-12-02",
  "reminded": [
   "fd-564754",
   "fd-575397",
@@ -3247,6 +3247,27 @@
   "9c6e3952389725f5",
   "eeb99e7b95304459",
   "448c33e5a93ed83e",
-  "afcf30d4e730c3b5"
+  "afcf30d4e730c3b5",
+  "adb6ac8221385a12",
+  "87b945f650a17ab2",
+  "a50ba4405bdf34c1",
+  "600c9a2edc808337",
+  "abd521f45c06d5bd",
+  "6fd58c60e75e73e1",
+  "0d969c767c1d7f99",
+  "7a930a15ca82b19e",
+  "432ad8184cce62a7",
+  "e8b29d249d5b5bde",
+  "8ebda2a10b78848f",
+  "944cbfe8d3fde39b",
+  "98644db6cb80dd31",
+  "e65ccad0fbff12e5",
+  "98c4238884abd5ea",
+  "ef2f7e94f091e897",
+  "3c6a401007350ce6",
+  "da83e66a12d18f23",
+  "be6bee254cc3543a",
+  "88f9345a0e882b66",
+  "18c012aa35872a3c"
  ]
 }
