@@ -17,8 +17,8 @@
   },
   "2026-12-09": {
    "cricket": 0,
-   "football": 0,
-   "news": 2
+   "football": 1,
+   "news": 3
   }
  },
  "last_run_date": "2026-12-09",
@@ -30,14 +30,6 @@
   "fd-564775"
  ],
  "seen": [
-  "ee6ea0b5454b6c48",
-  "aef5a072106a9bfc",
-  "a8ff33c3f963653b",
-  "8f4ebc99eaf46cdf",
-  "8b989a88574b65d8",
-  "1bc7d7a9419017ef",
-  "954cf467a7c6f7f4",
-  "5fb30a7a62041060",
   "5a85b9f3bf85d1f1",
   "ad9c8471cea21c7b",
   "20ae7dbefe4dd5e3",
@@ -4029,6 +4021,14 @@
   "9a3f54747e34cf4a",
   "e19e0ed1dd9cb7a6",
   "0b42eb0bd6b87477",
-  "dc5651c794c993e7"
+  "dc5651c794c993e7",
+  "5f07d773f168b3f0",
+  "5da4165dbaa4e614",
+  "4d0165e7ec98595f",
+  "eb17e3610421a0dc",
+  "5b2a2d9dbc952531",
+  "f2ce2ade0927bc68",
+  "a0c2b0148fa67cff",
+  "df6209436d4dfe12"
  ]
 }
