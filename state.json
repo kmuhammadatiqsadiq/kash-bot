@@ -17,7 +17,7 @@
   },
   "2026-12-09": {
    "cricket": 0,
-   "football": 2,
+   "football": 3,
    "news": 4
   }
  },
@@ -30,8 +30,6 @@
   "fd-564775"
  ],
  "seen": [
-  "782544a84ecbdaf3",
-  "39fdedc0650b98f2",
   "f72df94cb2e8a5cf",
   "87650022bcf695a7",
   "170fcc46c599c9eb",
@@ -4029,6 +4027,8 @@
   "b8e6547629c8c93e",
   "4823463803a6188a",
   "05c9d44102c41af3",
-  "ae41ff9959fc9cc7"
+  "ae41ff9959fc9cc7",
+  "aed9e8ec4ba3adfc",
+  "92717c13838bfde3"
  ]
 }
