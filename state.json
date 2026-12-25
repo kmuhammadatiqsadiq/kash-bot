@@ -1,10 +1,5 @@
 {
  "daily": {
-  "2026-12-22": {
-   "cricket": 2,
-   "football": 4,
-   "news": 5
-  },
   "2026-12-23": {
    "cricket": 1,
    "football": 4,
@@ -19,9 +14,14 @@
    "cricket": 0,
    "football": 0,
    "news": 5
+  },
+  "2026-12-26": {
+   "cricket": 0,
+   "football": 0,
+   "news": 0
   }
  },
- "last_run_date": "2026-12-25",
+ "last_run_date": "2026-12-26",
  "reminded": [
   "fd-564754",
   "fd-575397",
