@@ -1,10 +1,5 @@
 {
  "daily": {
-  "2026-12-28": {
-   "cricket": 0,
-   "football": 0,
-   "news": 5
-  },
   "2026-12-29": {
    "cricket": 1,
    "football": 3,
@@ -19,9 +14,14 @@
    "cricket": 0,
    "football": 4,
    "news": 5
+  },
+  "2027-01-01": {
+   "cricket": 0,
+   "football": 4,
+   "news": 1
   }
  },
- "last_run_date": "2026-12-31",
+ "last_run_date": "2027-01-01",
  "reminded": [
   "fd-564754",
   "fd-575397",
@@ -32,36 +32,6 @@
   "fd-564780"
  ],
  "seen": [
-  "a8b587bea9083cff",
-  "0bb7b7fe52af534c",
-  "1d1c193c9d622a24",
-  "af724a0e5bdb5876",
-  "8801208b95e595cd",
-  "2344d0ab7dc605cd",
-  "82f5447328ef80cf",
-  "7ae8f2fc1aff7571",
-  "75f82fdff8ecf9b5",
-  "0b624551a3c5367a",
-  "4089256fd7f62e38",
-  "343bdc1a01e2dd44",
-  "6d36a92ed8c6d092",
-  "2f1e1f61ab9abf6f",
-  "b98f012b399c5758",
-  "7bd7a87a04d9286f",
-  "4f5b532138acb36a",
-  "cadba717efe9877b",
-  "08cb29c5233ca4f3",
-  "3c374870b51ee7ec",
-  "ff7921c60bf3b5a0",
-  "fc958a880f73e8c5",
-  "f6339205e6c83da8",
-  "2af1ef28b365d498",
-  "f6458a0b1703d714",
-  "db574fee9f7f4220",
-  "c894bf34752de69d",
-  "00b2bbd41a7951cb",
-  "7b87c99261d89776",
-  "331d043bdfe13176",
   "92bb4d662f224abb",
   "6d599494dbd57ebe",
   "ef7388bb532d5d93",
@@ -4031,6 +4001,36 @@
   "f4b7948ccff1ee4e",
   "451dc523d43118a2",
   "722e5f8c442fe9d4",
-  "502fa229609b23b6"
+  "502fa229609b23b6",
+  "46697d5a7c131efb",
+  "32354c24fbecb443",
+  "997de0e8db7acac9",
+  "a70cf9a53fbeedf2",
+  "a1c5e7c276f287d5",
+  "5fa7b63ca935497d",
+  "436ada12b4a09f8d",
+  "f4aa6f318c8c08d2",
+  "77d4783cd9dfb8fe",
+  "06641de3fe290e10",
+  "b601b867c70b0ba8",
+  "768766d4c32c7ad6",
+  "8a517e0705810173",
+  "97c227d9b18e7115",
+  "7073d74d9f3eb7f9",
+  "6ca22a5dec9fa3ef",
+  "8b33ce7bb27244eb",
+  "697f10c46963ba3b",
+  "c66d07c2ee66a587",
+  "a65c450492909d1b",
+  "f829583e7bd65978",
+  "3e2a13bee1096566",
+  "3fbb80a69d3e5ea2",
+  "1254c60fe411c167",
+  "ebeb910800d20824",
+  "e175f36349b52be5",
+  "a94d4e32cdae2731",
+  "602ed5e10ac823f4",
+  "2301472cf612cd9c",
+  "03e2b459317594f0"
  ]
 }
