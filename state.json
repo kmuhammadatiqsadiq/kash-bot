@@ -1,10 +1,5 @@
 {
  "daily": {
-  "2026-12-29": {
-   "cricket": 1,
-   "football": 3,
-   "news": 5
-  },
   "2026-12-30": {
    "cricket": 1,
    "football": 4,
@@ -19,9 +14,14 @@
    "cricket": 1,
    "football": 4,
    "news": 5
+  },
+  "2027-01-02": {
+   "cricket": 0,
+   "football": 2,
+   "news": 5
   }
  },
- "last_run_date": "2027-01-01",
+ "last_run_date": "2027-01-02",
  "reminded": [
   "fd-564754",
   "fd-575397",
@@ -32,33 +32,6 @@
   "fd-564780"
  ],
  "seen": [
-  "05d5ce781cc76058",
-  "252ab33b8862842a",
-  "4dab65f4db630697",
-  "16692b067ef22312",
-  "1aa49e213f2329a3",
-  "95c5ba47f3f14be5",
-  "d6800b4b3a9c23c8",
-  "80b8eadd83410429",
-  "f705a533bf3168d6",
-  "b3e9ff039e52a3ac",
-  "0d6ddb399c9efae9",
-  "6c12fcaddfb1d1e9",
-  "5234c589d827d0e3",
-  "cb12ba1a02699144",
-  "4941e0eaf6134e7c",
-  "a22170c566576645",
-  "ed20daf336404dd4",
-  "94e0df8737ceed8c",
-  "6e44b12a82460cbd",
-  "3e95b47fa9e34bf5",
-  "33f9505eed47df3a",
-  "2f0a8af54d7eb749",
-  "179b43911a821463",
-  "aa309c244f485382",
-  "edad4dba54832305",
-  "41f2afa9944ff9d1",
-  "dd826e54d43bcfe9",
   "711ccc08d6eeac16",
   "c62f5424f23b91aa",
   "2f6247eaa1e163ca",
@@ -4031,6 +4004,33 @@
   "892d60746ef839f7",
   "fb1641986f7fd1e7",
   "229157a054c4c61a",
-  "6df780fe911a72bb"
+  "6df780fe911a72bb",
+  "2de7175322383b65",
+  "bb120e2f5d09ef05",
+  "0c72962376a68084",
+  "b9e80e23c6b8b88c",
+  "95613043fea808e6",
+  "3f39039c112564ef",
+  "ef32bbb73f9af3b5",
+  "5f84e527cb5a0e2e",
+  "9eff32b669dbcc91",
+  "f29884b192b1d534",
+  "23d6344349045fb7",
+  "a87ef3fc8b0ef382",
+  "4e3052f09653ab34",
+  "55acbbd36d274572",
+  "cd926c0b382d7124",
+  "fb92ac7c890a88a5",
+  "dc8ff85aa7f86ef2",
+  "b95cdd2e5489bbde",
+  "55ead069af759172",
+  "b922b9d9f18c1d82",
+  "bab52e279cea8f9d",
+  "70db3f4f0a5e5741",
+  "e6cb81ffae4d051e",
+  "bc601835b85a2fb9",
+  "df264eb67b8a8d65",
+  "035c25a9be877764",
+  "d5e4ba2ef8ef109e"
  ]
 }
